@@ -1,0 +1,8 @@
+                precision    recall  f1-score   support
+
+    Safe Email     0.9904    0.9927    0.9916      2193
+Phishing Email     0.9876    0.9838    0.9857      1297
+
+      accuracy                         0.9894      3490
+     macro avg     0.9890    0.9883    0.9886      3490
+  weighted avg     0.9894    0.9894    0.9894      3490

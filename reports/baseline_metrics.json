@@ -1,0 +1,25 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "dataset_size": 17447,
+    "training_samples": 13957,
+    "testing_samples": 3490,
+    "accuracy": 0.9833810888252149,
+    "phishing_precision": 0.988950276243094,
+    "phishing_recall": 0.9660755589822668,
+    "phishing_f1_score": 0.9773790951638065,
+    "roc_auc": 0.998224532322477,
+    "confusion_matrix": [
+        [
+            2179,
+            14
+        ],
+        [
+            44,
+            1253
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "Safe Email",
+        "Phishing Email"
+    ]
+}

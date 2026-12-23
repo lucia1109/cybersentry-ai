@@ -1,0 +1,21 @@
+{
+    "model": "TF-IDF + Tuned Linear SVM",
+    "threshold": 8.881784197001252e-16,
+    "accuracy": 0.9893982808022923,
+    "phishing_precision": 0.9876160990712074,
+    "phishing_recall": 0.9838087895142636,
+    "phishing_f1_score": 0.9857087678640402,
+    "roc_auc": 0.9992121142444892,
+    "confusion_matrix": [
+        [
+            2177,
+            16
+        ],
+        [
+            21,
+            1276
+        ]
+    ],
+    "validation_samples": 2792,
+    "final_test_samples": 3490
+}

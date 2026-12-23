@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16
+    container_name: cybersentry-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: cybersentry
+      POSTGRES_USER: cybersentry_dev
+      POSTGRES_PASSWORD: change_this_local_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - cybersentry_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cybersentry_dev -d cybersentry"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  cybersentry_postgres_data:
